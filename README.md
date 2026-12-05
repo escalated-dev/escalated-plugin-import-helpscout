@@ -63,4 +63,4 @@ This plugin imports conversations, customers, users, mailboxes and tags from Hel
 
 ## License
 
-MIT. Copyright (c) 2026 Escalated.dev. See [LICENSE](LICENSE).
+AGPL-3.0. Copyright (c) 2026 Escalated.dev. See [LICENSE](LICENSE).
